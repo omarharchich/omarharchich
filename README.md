@@ -2,7 +2,7 @@
 
 **Tech-Lead Web Developer** • Casablanca, Morocco
 
-Building scalable web applications with modern stacks. Currently leading development at Petrom Maroc, working on AI-powered portals and B2B loyalty systems.
+Full-stack developer with 5+ years of experience leading web development teams. Currently managing technical architecture and development at Petrom Maroc.
 
 ## Tech Stack
 
