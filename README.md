@@ -2,7 +2,7 @@
 
 **Tech-Lead Web Developer** • Casablanca, Morocco
 
-Full-stack developer with 5+ years of experience leading web development teams. Currently managing technical architecture and development at Petrom Maroc.
+Full-stack developer with 6+ years of experience leading web development teams. Currently managing technical architecture and development at Petrom Maroc.
 
 ## Tech Stack
 
